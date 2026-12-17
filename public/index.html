@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IoT Weather Monitoring</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>IoT Weather Monitoring</h1>
+
+  <div class="container">
+
+    <!-- Mesure actuelle + bouton Fetch Now -->
+    <section class="card">
+      <h2>Current reading</h2>
+
+      <div class="values">
+        <div class="value">
+          <span class="label">Temperature</span>
+          <span class="number" id="temperature">--</span>
+        </div>
+        <div class="value">
+          <span class="label">Humidity</span>
+          <span class="number" id="humidity">--</span>
+        </div>
+      </div>
+
+      <p id="currentTime">No reading yet</p>
+
+      <button id="fetchBtn">Fetch Now</button>
+      <p id="message"></p>
+    </section>
+
+    <!-- Mesures des dernières 24 heures -->
+    <section class="card">
+      <h2>Last 24 hours</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Date and time</th>
+            <th>Temperature (°C)</th>
+            <th>Humidity (%)</th>
+          </tr>
+        </thead>
+        <tbody id="readingsBody"></tbody>
+      </table>
+
+      <p id="emptyMessage">No readings in the last 24 hours.</p>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
